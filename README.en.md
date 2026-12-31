@@ -20,7 +20,7 @@ The correction was then reapplied to a clean copy of the updated version 9.4.3, 
 
 The resulting APK was tested on an Android device, and the game successfully proceeded past the previous connection error.
 
-Project Goals
+## Project Goals
 
 - Restore the game's offline startup process.
 - Preserve the original game resources whenever possible.
@@ -28,7 +28,7 @@ Project Goals
 - Document the technical changes and testing process.
 - Make the process easier to understand and reproduce.
 
-Current Status
+## Current Status
 
 The offline startup correction has been tested by the project owner.
 
@@ -36,7 +36,7 @@ Some issues remain under investigation, including the audio behavior during star
 
 This fix does not restore Gameloft's original online servers or guarantee that online-dependent features will work.
 
-Credits
+## Credits
 
 - Project owner: Testing, investigation, and project organization.
 - ChatGPT: Assistance during the initial investigation and development attempts.
