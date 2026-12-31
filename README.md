@@ -1,9 +1,9 @@
 # LBC2 Connection Fix
 
-[🇧🇷 Português](README.md) | **🇺🇸 English**
+**🇧🇷 Português** | [🇺🇸 English](README.en.md)
 
-## About the project
+## Sobre o projeto
 
-An unofficial community project aiming to restore offline functionality to the original *Little Big City 2* Android game.
+Projeto comunitário e não oficial que busca restaurar o funcionamento offline do jogo original *Little Big City 2* para Android.
 
-This project is not affiliated with Gameloft.
+Este projeto não é afiliado à Gameloft.
