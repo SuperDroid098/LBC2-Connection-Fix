@@ -1,12 +1,12 @@
 # LBC2 Connection Fix
 
-**Sobre eo Projeto**
+## **Sobre eo Projeto**
 
 O LBC2 Connection Fix é um projeto comunitário e não oficial que busca restaurar o funcionamento offline do jogo original Little Big City 2 para Android.
 
 Após o encerramento dos serviços online relacionados ao jogo, determinadas etapas de inicialização passaram a impedir que os jogadores avançassem normalmente, mesmo quando o objetivo era apenas jogar offline.
 
-História do desenvolvimento
+## História do desenvolvimento
 
 O desenvolvimento começou com várias tentativas de identificar e corrigir o bloqueio de conexão com a internet.
 
